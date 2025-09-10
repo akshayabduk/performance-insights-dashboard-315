@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/home/kavia/workspace/code-generation/performance-insights-dashboard-315/employee_performance_frontend"
+}
